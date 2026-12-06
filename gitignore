@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Hasil sementara
+tangkapan/
+runs/
+
+# DATA WAJAH: jangan diunggah (data biometrik, butuh persetujuan pemilik)
+dataset/
+dataset_wajah/
+raw/
+*.zip
+
+# Bobot model (best.pt) memuat pola wajah anggota yang dilatih.
+# Hapus tanda # di bawah jika kelompok tidak ingin bobot ikut terunggah:
+# best.pt
